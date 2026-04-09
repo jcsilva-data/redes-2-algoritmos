@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.out
+cmake-build-debug/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
